@@ -42,3 +42,6 @@
 - Preview opnieuw gedeployd naar https://muse-ai-careel-home01-02.pages.dev
 - Footer-knop liet de pagina naar boven springen (focus op de checkbox
   bovenaan); checkbox staat nu fixed, dus de pagina blijft staan.
+- Footer-knoppen "Over Ons"/"Contact" vervangen door dezelfde knoppen
+  als in de CTA erboven: "Stuur een e-mail" en "Meer over Careel"
+  (vertaald in EN/RO). Header blijft Over Ons/Contact.
