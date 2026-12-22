@@ -55,3 +55,6 @@
   emoji-vlaggen op Windows als letters renderen).
 - Licht/donker-knop in de header verplaatst naar links van het
   hamburger-menu; footer-knop blijft links staan.
+- Knoppen "Verken Groen Leven"/"Verken Kunst" onder de intro-tekst
+  verwijderd en in het hamburger-menu gezet, boven Over Ons en
+  Contact (na de taal-switch). De categoriekaarten blijven staan.
