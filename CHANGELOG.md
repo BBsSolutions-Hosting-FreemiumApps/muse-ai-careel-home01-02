@@ -40,3 +40,5 @@
 - Licht/donker-knop staat nu links in de header, en dezelfde knop staat
   ook links in de footer. Beide knoppen bedienen dezelfde schakelaar.
 - Preview opnieuw gedeployd naar https://muse-ai-careel-home01-02.pages.dev
+- Footer-knop liet de pagina naar boven springen (focus op de checkbox
+  bovenaan); checkbox staat nu fixed, dus de pagina blijft staan.

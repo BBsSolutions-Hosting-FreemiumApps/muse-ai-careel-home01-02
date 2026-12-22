@@ -96,7 +96,9 @@ h1, h2, h3, p { margin: 0; }
 .skip-link:focus { top: 1rem; }
 
 /* visueel verborgen checkbox (blijft bereikbaar voor toetsenbord) */
-.theme-input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* fixed i.p.v. absolute: klikken op de footer-knop focust de checkbox,
+   en de pagina mag dan niet naar boven springen */
+.theme-input { position: fixed; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 
 /* ---------- logo en knoppen (alle pillen 52px hoog, knoppen erin 44px) ---------- */
 .logo {
