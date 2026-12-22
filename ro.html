@@ -33,24 +33,45 @@
 
   <header class="site-header">
     <div class="wrap">
-      <label class="theme-toggle" for="theme">
-        <span class="t-dark">Luminos</span><span class="t-light">Întunecat</span>
-        <span class="switch" aria-hidden="true"></span>
-      </label>
+      <div class="header-start">
+        <a class="logo" href="ro.html"><img src="assets/logo.svg" alt="Careel" width="144" height="36"></a>
 
-      <a class="logo" href="ro.html"><img src="assets/logo.svg" alt="Careel" width="144" height="36"></a>
+        <details class="flag-menu">
+          <summary class="flag-btn" aria-label="Limbă: Română"><svg class="flag-svg" viewBox="0 0 60 40" aria-hidden="true"><rect width="20" height="40" fill="#002b7f"/><rect x="20" width="20" height="40" fill="#fcd116"/><rect x="40" width="20" height="40" fill="#ce1126"/></svg>RO<span class="caret" aria-hidden="true">▾</span></summary>
+          <div class="flag-panel">
+            <a href="index.html" hreflang="nl" lang="nl"><svg class="flag-svg" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="13.4" fill="#ae1c28"/><rect y="13.3" width="60" height="13.4" fill="#fff"/><rect y="26.6" width="60" height="13.4" fill="#21468b"/></svg>Nederlands</a>
+            <a href="en.html" hreflang="en" lang="en"><svg class="flag-svg" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="8"/></svg>English</a>
+          </div>
+        </details>
 
-      <nav class="main-nav" aria-label="Meniu principal">
-        <a class="btn" href="#over">Despre Noi</a>
-        <a class="btn" href="#contact">Contact</a>
-      </nav>
-
-      <div class="controls">
-        <nav class="lang" aria-label="Limbă">
-          <a href="index.html" hreflang="nl" lang="nl" title="Nederlands"><span class="flag" aria-hidden="true">🇳🇱</span>NL</a>
-          <a href="en.html" hreflang="en" lang="en" title="English"><span class="flag" aria-hidden="true">🇬🇧</span>EN</a>
-          <a href="ro.html" hreflang="ro" lang="ro" title="Română" aria-current="page"><span class="flag" aria-hidden="true">🇷🇴</span>RO</a>
+        <nav class="main-nav" aria-label="Meniu principal">
+          <a class="btn" href="#over">Despre Noi</a>
+          <a class="btn" href="#contact">Contact</a>
         </nav>
+      </div>
+
+      <div class="header-end">
+        <label class="theme-toggle" for="theme">
+          <span class="t-dark">Luminos</span><span class="t-light">Întunecat</span>
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+
+        <details class="burger">
+          <summary class="burger-btn" aria-label="Deschide meniul"><span></span><span></span><span></span></summary>
+          <nav class="burger-panel" aria-label="Meniu principal">
+            <nav class="lang" aria-label="Limbă">
+            <a href="index.html" hreflang="nl" lang="nl" title="Nederlands"><svg class="flag-svg" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="13.4" fill="#ae1c28"/><rect y="13.3" width="60" height="13.4" fill="#fff"/><rect y="26.6" width="60" height="13.4" fill="#21468b"/></svg>NL</a>
+            <a href="en.html" hreflang="en" lang="en" title="English"><svg class="flag-svg" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="8"/></svg>EN</a>
+            <a href="ro.html" hreflang="ro" lang="ro" title="Română" aria-current="page"><svg class="flag-svg" viewBox="0 0 60 40" aria-hidden="true"><rect width="20" height="40" fill="#002b7f"/><rect x="20" width="20" height="40" fill="#fcd116"/><rect x="40" width="20" height="40" fill="#ce1126"/></svg>RO</a>
+            </nav>
+            <a class="btn" href="#over">Despre Noi</a>
+            <a class="btn" href="#contact">Contact</a>
+            <label class="theme-toggle" for="theme">
+              <span class="t-dark">Luminos</span><span class="t-light">Întunecat</span>
+              <span class="switch" aria-hidden="true"></span>
+            </label>
+          </nav>
+        </details>
       </div>
     </div>
   </header>
@@ -103,10 +124,6 @@
     <section class="cta" id="contact">
       <h2>Gata să începi?</h2>
       <p>Alătură-te oamenilor creativi care fac parte din comunitatea Careel sau contactează-ne dacă ai o întrebare.</p>
-      <div class="cta-actions">
-        <a class="btn" href="mailto:tranisu172@gmail.com">Trimite un e-mail</a>
-        <a class="btn btn--ghost" href="#over">Mai multe despre Careel</a>
-      </div>
     </section>
   </main>
 

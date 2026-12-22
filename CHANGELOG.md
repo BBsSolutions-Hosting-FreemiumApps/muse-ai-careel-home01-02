@@ -45,3 +45,13 @@
 - Footer-knoppen "Over Ons"/"Contact" vervangen door dezelfde knoppen
   als in de CTA erboven: "Stuur een e-mail" en "Meer over Careel"
   (vertaald in EN/RO). Header blijft Over Ons/Contact.
+- CTA-knoppen "Stuur een e-mail"/"Meer over Careel" uit de
+  "Klaar om te beginnen?"-sectie verwijderd (staan al in de footer).
+- Hamburger-menu rechtsboven (puur HTML/CSS via details/summary):
+  begint met de taal-switch, daarna Over Ons, Contact en de
+  licht/donker-knop. Volledige taal-switch uit de header gehaald.
+- In de header tussen logo en Over Ons een vlag-uitklap met de
+  huidige taal en de andere talen (inline SVG-vlaggen, omdat
+  emoji-vlaggen op Windows als letters renderen).
+- Licht/donker-knop in de header verplaatst naar links van het
+  hamburger-menu; footer-knop blijft links staan.

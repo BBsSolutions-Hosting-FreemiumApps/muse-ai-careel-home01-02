@@ -138,7 +138,50 @@ h1, h2, h3, p { margin: 0; }
 }
 .main-nav, .footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
 
-.controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem; }
+.header-start, .header-end { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .75rem; }
+
+/* vlag-uitklap (huidige taal) tussen logo en Over Ons */
+.flag-menu, .burger { position: relative; }
+.flag-menu summary, .burger summary { list-style: none; cursor: pointer; }
+.flag-menu summary::-webkit-details-marker, .burger summary::-webkit-details-marker { display: none; }
+.flag-menu summary:focus-visible, .burger summary:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+.flag-btn {
+  display: flex; align-items: center; gap: 8px;
+  height: 52px; padding: 0 14px;
+  background: #fff; border: 1px solid #e5e5e5; border-radius: 999px;
+  font-size: 12px; font-weight: 700; color: var(--black);
+  user-select: none;
+}
+.flag-svg { width: 24px; height: 16px; border-radius: 3px; border: 1px solid rgba(0, 0, 0, .18); }
+.caret { font-size: 10px; }
+.flag-panel, .burger-panel {
+  position: absolute; top: calc(100% + .5rem); z-index: 30;
+  display: flex; flex-direction: column; gap: .5rem;
+  padding: .5rem; border-radius: 20px;
+  background: #fff; color: var(--black);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, .25);
+}
+.flag-panel { left: 0; min-width: 11rem; }
+.flag-panel a {
+  display: flex; align-items: center; gap: 10px;
+  min-height: 44px; padding: .5rem .75rem; border-radius: 12px;
+  font-size: 14px; font-weight: 700;
+}
+.flag-panel a:hover { background: #f2f2f2; }
+
+/* hamburger rechtsboven: taal-switch eerst, dan alles uit de header */
+.burger-btn {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  width: 52px; height: 52px;
+  background: #fff; border: 1px solid #e5e5e5; border-radius: 50%;
+  user-select: none;
+}
+.burger-btn span { display: block; width: 22px; height: 3px; border-radius: 999px; background: var(--black); }
+.burger[open] .burger-btn { background: var(--green); border-color: var(--green); }
+.burger[open] .burger-btn span { background: #fff; }
+.burger-panel { right: 0; min-width: 15rem; align-items: stretch; }
+.burger-panel .lang { justify-content: center; border: 1px solid #e5e5e5; }
+.burger-panel .theme-toggle { justify-content: center; }
 
 .lang {
   display: flex; align-items: center; gap: 4px;
@@ -153,7 +196,7 @@ h1, h2, h3, p { margin: 0; }
 }
 .lang a:hover { background: #f2f2f2; }
 .lang a[aria-current] { background: var(--green); color: #fff; }
-.lang .flag { font-size: 18px; line-height: 1; }
+.lang .flag-svg { width: 22px; height: 15px; }
 
 .theme-toggle {
   display: flex; align-items: center; gap: 8px;
@@ -238,8 +281,6 @@ body:has(#theme:checked) .t-light { display: inline; }
 .cta { max-width: 64rem; margin: 0 auto; padding: 5rem 1.5rem; text-align: center; scroll-margin-top: 6rem; }
 .cta h2 { font-size: clamp(1.75rem, 5vw, 2.25rem); font-weight: 800; line-height: 1.2; margin-bottom: 1rem; }
 .cta p { font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 35rem; margin: 0 auto; }
-.cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 2rem; }
-.cta-actions .btn { min-height: 52px; padding-inline: 1.75rem; }
 
 /* ---------- footer ---------- */
 .site-footer { background: var(--bar); border-top: 1px solid var(--bar-border); transition: background-color .3s; }
