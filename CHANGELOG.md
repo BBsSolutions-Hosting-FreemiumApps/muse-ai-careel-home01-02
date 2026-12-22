@@ -72,3 +72,7 @@
   welkom), sitemap.xml (met hreflang), agents.md en humans.txt.
   Plus JSON-LD (Organization/WebSite/WebPage) in de head.
   Preview blijft noindex via X-Robots-Tag; robots.txt is voor live.
+- In de footer zijn Over Ons/Contact in het midden vervangen door één
+  "Stuur een e-mail"-knop (vertaald in EN/RO). Header houdt Over
+  Ons/Contact. Mail/Meer-knoppen uit het footer-menu gehaald om
+  dubbelingen te voorkomen.
