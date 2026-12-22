@@ -6,7 +6,11 @@ Laatst bijgewerkt: 22 december 2026 (Muse, fixronde na audit)
 
 - Audit van de placeholderversie gedaan op 22 december 2026; Ben gaf daarna
   opdracht de fix in deze repo (`muse-ai-careel-home01-02`) te zetten.
-- Fix staat in deze repo op `main`. **Niet gedeployd, niets live gezet.**
+- Fix staat in deze repo op `main`.
+- Preview live sinds 22 december 2026 op https://muse-ai-careel-home01-02.pages.dev
+  (Cloudflare Pages-project `muse-ai-careel-home01-02`, deployment
+  `3b85d5dc-6f58-4654-b2df-e8bc8e8700cd`, met noindex). Geen custom domain;
+  de echte site is niet aangeraakt. NL/EN/RO live gecontroleerd in de browser.
 - Eén builder per ronde: deze ronde was Muse. Volgende ronde pas na Bens akkoord.
 
 ## Wat er is gefixt

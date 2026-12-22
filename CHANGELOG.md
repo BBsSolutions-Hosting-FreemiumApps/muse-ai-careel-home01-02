@@ -27,3 +27,9 @@
 - Kaarten openen niet meer in een nieuw tabblad; afbeeldingen hebben
   breedte/hoogte en de eerste kaart laadt met voorrang.
 - `README.md` uitgeschreven en `STATUS.md` toegevoegd als overdrachtspunt.
+
+## 22 december 2026 — preview op Cloudflare Pages
+
+- Preview gedeployd naar https://muse-ai-careel-home01-02.pages.dev
+  (project `muse-ai-careel-home01-02`, noindex via `_headers`/`robots.txt`
+  in de deploy, geen custom domain). NL/EN/RO live gecontroleerd.

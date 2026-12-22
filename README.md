@@ -28,5 +28,7 @@ python3 -m http.server 8000
 
 ## Deploy
 
-Nog niet gedeployd. Canonical/hreflang wijzen naar `https://careel.eu/` —
-controleer eerst of dat het definitieve domein is. Zie `STATUS.md`.
+Preview: https://muse-ai-careel-home01-02.pages.dev (Cloudflare Pages,
+noindex, geen custom domain). Canonical/hreflang wijzen naar
+`https://careel.eu/` — controleer eerst of dat het definitieve domein is.
+Zie `STATUS.md`.
