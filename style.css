@@ -209,7 +209,7 @@ h1, h2, h3, p { margin: 0; }
 .burger-panel .btn--ghost { color: var(--black); }
 .ai-links {
   display: flex; flex-direction: column; gap: 2px;
-  border-top: 1px solid #e5e5e5; padding-top: .5rem;
+  border-bottom: 1px solid #e5e5e5; padding-bottom: .5rem;
 }
 .ai-links span {
   padding: .25rem .75rem; font-size: 11px; font-weight: 700;
@@ -335,3 +335,20 @@ body:has(#theme:checked) .t-light { display: inline; }
   *, *::before, *::after { transition: none !important; }
   .card:hover img { transform: none; }
 }
+
+/* footer: alleen een klein vlaggetje, subtiele licht/donker-knop */
+.flag-btn--small {
+  height: 44px; padding: 0 8px;
+  background: transparent; border-color: transparent;
+}
+.flag-btn--small .flag-svg { width: 32px; height: 22px; border-radius: 5px; }
+.flag-btn--small:hover { background: rgba(127, 127, 127, .15); }
+.theme-toggle--subtle {
+  height: 44px; padding: 0 12px;
+  background: transparent; border: 1px solid var(--bar-border);
+  color: var(--text); font-size: 11px; opacity: .85;
+}
+.theme-toggle--subtle:hover { opacity: 1; }
+.theme-toggle--subtle .switch { width: 30px; height: 17px; background: rgba(127, 127, 127, .55); }
+.theme-toggle--subtle .switch::after { width: 13px; height: 13px; }
+body:has(#theme:checked) .theme-toggle--subtle .switch::after { transform: translateX(13px); }

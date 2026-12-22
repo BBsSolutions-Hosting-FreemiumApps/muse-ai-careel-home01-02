@@ -76,3 +76,10 @@
   "Stuur een e-mail"-knop (vertaald in EN/RO). Header houdt Over
   Ons/Contact. Mail/Meer-knoppen uit het footer-menu gehaald om
   dubbelingen te voorkomen.
+- Footer rustiger: alleen een klein vlaggetje (klikbaar, zelfde
+  uitklap) in plaats van de witte taal-pill, en een subtiele
+  licht/donker-knop (transparant, dunne rand) in plaats van de witte
+  pill. Header blijft zoals hij was.
+- In het footer-menu staan "Voor AI en zoekmachines" en de
+  GEO/SEO-links nu bovenaan, boven de taal-switch, in plaats van
+  onder de licht/donker-knop.
