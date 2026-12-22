@@ -246,7 +246,6 @@ body:has(#theme:checked) .t-light { display: inline; }
   justify-items: center; align-items: center; gap: 1.5rem;
   padding-top: 1.5rem; padding-bottom: 1.5rem;
 }
-.copyright { font-size: 12px; }
 
 /* ---------- desktop (≥ 768px) ---------- */
 @media (min-width: 768px) {
@@ -257,8 +256,9 @@ body:has(#theme:checked) .t-light { display: inline; }
   .about .wrap { grid-template-columns: 1fr 1fr; }
   .about-text > p:not(.eyebrow) { font-size: 16px; }
   .site-footer .wrap { grid-template-columns: 1fr auto 1fr; }
-  .site-footer .logo { justify-self: start; }
-  .copyright { justify-self: end; }
+  .site-footer .theme-toggle { justify-self: start; }
+  .site-footer .logo { justify-self: center; }
+  .site-footer .footer-nav { justify-self: end; }
 }
 
 /* ---------- minder beweging ---------- */

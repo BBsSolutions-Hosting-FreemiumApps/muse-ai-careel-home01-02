@@ -33,3 +33,10 @@
 - Preview gedeployd naar https://muse-ai-careel-home01-02.pages.dev
   (project `muse-ai-careel-home01-02`, noindex via `_headers`/`robots.txt`
   in de deploy, geen custom domain). NL/EN/RO live gecontroleerd.
+
+## 22 december 2026 — aanpassingen op verzoek van Ben
+
+- Copyrightregel "© 2006–2026 Careel" uit de footer verwijderd (alle talen).
+- Licht/donker-knop staat nu links in de header, en dezelfde knop staat
+  ook links in de footer. Beide knoppen bedienen dezelfde schakelaar.
+- Preview opnieuw gedeployd naar https://muse-ai-careel-home01-02.pages.dev
