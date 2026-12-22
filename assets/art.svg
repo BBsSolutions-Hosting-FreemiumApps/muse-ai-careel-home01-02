@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Abstracte kunst met kleurrijke vormen">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173b2a"/><stop offset=".55" stop-color="#205c3d"/><stop offset="1" stop-color="#0f2d20"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="870" cy="205" r="165" fill="#ffd95e"/>
+  <circle cx="870" cy="205" r="165" fill="none" stroke="#fff3b0" stroke-width="10" stroke-dasharray="4 22" stroke-linecap="round"/>
+  <path d="M90 640 C260 390 390 690 560 430 C700 215 830 470 1110 250 L1110 800 L90 800 Z" fill="#117d43" opacity=".88"/>
+  <path d="M0 705 C230 520 390 735 620 555 C830 392 980 610 1200 470 L1200 800 L0 800 Z" fill="#0b3d27"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M130 250 C300 90 470 330 650 165" stroke="#ff8a5b" stroke-width="34"/>
+    <path d="M105 355 C285 215 430 430 610 285" stroke="#7bd3f7" stroke-width="24"/>
+    <path d="M180 470 C330 360 470 540 650 410" stroke="#f6c453" stroke-width="18"/>
+  </g>
+  <g>
+    <circle cx="235" cy="190" r="58" fill="#ff6b6b"/>
+    <circle cx="430" cy="300" r="34" fill="#ffffff"/>
+    <rect x="545" y="105" width="92" height="92" rx="18" fill="#7bd3f7" transform="rotate(18 591 151)"/>
+    <path d="M760 520 l78 -128 l78 128 Z" fill="#ff8a5b"/>
+    <path d="M255 585 q55 -95 110 0 q-55 42 -110 0Z" fill="#ffd95e"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".9">
+    <path d="M150 110 h70 M185 75 v70"/>
+    <path d="M1015 455 h58 M1044 426 v58"/>
+    <path d="M690 650 h52 M716 624 v52"/>
+  </g>
+</svg>

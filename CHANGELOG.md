@@ -1,0 +1,29 @@
+# CHANGELOG
+
+## 22 december 2026 — fixronde na audit (Muse)
+
+### Blokkers opgelost
+- Ontbrekende bestanden toegevoegd: `en.html`, `ro.html` (volledige
+  vertalingen), `content/nl.md`, `content/en.md`, `content/ro.md` en
+  `assets/` met `logo.svg`, `favicon.svg`, `green-living.svg`, `art.svg`.
+  Geen gebroken afbeeldingen of taal-links meer.
+- "Over Ons" linkte naar een kalenderpagina; linkt nu naar de
+  Over-sectie op de pagina zelf (`#over`).
+- "Contact" linkte naar een pagina met een kapotte formulier-shortcode;
+  linkt nu naar de contactsectie (`#contact`) met een mailknop.
+- CTA "Klaar om te beginnen?" had geen knop; heeft nu een mailknop en een
+  knop naar de Over-sectie. Ook de hero heeft nu twee acties.
+
+### Verbeteringen
+- `.cards` heeft nu dezelfde `max-width` (64rem) als de rest van de pagina.
+- Header-nav heet nu `main-nav` in plaats van `footer-nav`.
+- Thema volgt het systeem (`prefers-color-scheme`); de schakelaar wisselt
+  naar het andere thema. Nog steeds puur CSS, geen JavaScript.
+- Canonical, absolute hreflang, Open Graph, Twitter-card, theme-color en
+  favicon toegevoegd.
+- Skip-link, zichtbare focus op alle links, `prefers-reduced-motion` en
+  geen sticky header op mobiel (die was drie rijen hoog).
+- Niet-onderbouwde claim "honderden creatieve mensen" verwijderd.
+- Kaarten openen niet meer in een nieuw tabblad; afbeeldingen hebben
+  breedte/hoogte en de eerste kaart laadt met voorrang.
+- `README.md` uitgeschreven en `STATUS.md` toegevoegd als overdrachtspunt.
