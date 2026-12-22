@@ -1,0 +1,8 @@
+/* TEAM */
+Careel — kunst en groen leven
+Contact: tranisu172@gmail.com
+
+/* SITE */
+Talen: Nederlands, English, Română
+Techniek: semantisch HTML5, één CSS-bestand, geen frameworks
+Voor AI: https://careel.eu/llms.txt

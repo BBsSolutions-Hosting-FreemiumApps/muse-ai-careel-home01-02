@@ -1,0 +1,31 @@
+# Careel
+
+> Careel verbindt de wereld van beeldende kunst met praktisch, duurzaam groen leven.
+> Careel bridges visual art and practical, sustainable green living.
+> Careel îmbină arta vizuală cu viața verde practică și durabilă.
+
+Talen / Languages / Limbi: Nederlands (nl), English (en), Română (ro).
+Contact: tranisu172@gmail.com
+
+## Pagina's / Pages / Pagini
+
+- [Careel — Kunst en Groen Leven](https://careel.eu/): Nederlandse homepage.
+- [Careel — Art and Green Living](https://careel.eu/en.html): English homepage.
+- [Careel — Artă și Viață Verde](https://careel.eu/ro.html): Pagina principală în română.
+
+## Inhoud als markdown / Content as markdown
+
+- [content/nl.md](https://careel.eu/content/nl.md)
+- [content/en.md](https://careel.eu/content/en.md)
+- [content/ro.md](https://careel.eu/content/ro.md)
+- [llms-full.txt](https://careel.eu/llms-full.txt): volledige tekst van alle talen.
+
+## Bestemmingen / Destinations
+
+- Groen Leven / Green Living: https://backup.artandgreen.careel.eu/
+- Kunst / Art: https://careel.exto.org/
+
+## Optional
+
+- [agents.md](https://careel.eu/agents.md): uitleg voor AI-agents.
+- [sitemap.xml](https://careel.eu/sitemap.xml)

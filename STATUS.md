@@ -45,4 +45,8 @@ Zie `CHANGELOG.md`.
 
 - Alle lokale verwijzingen (HTML, CSS, SVG, markdown) bestaan in de repo.
 - Externe links geopend en gecontroleerd op 22 december 2026.
-- Geen JavaScript, één CSS-bestand met `:root`-variabelen.
+- Eén CSS-bestand met `:root`-variabelen; alleen een klein script dat
+  de menu's sluit bij een klik elders. Thema blijft puur CSS.
+- GEO/SEO: llms.txt, llms-full.txt, robots.txt, sitemap.xml, agents.md,
+  humans.txt en JSON-LD aanwezig (gegenereerd door generate.py).
+  Preview blijft noindex via X-Robots-Tag in _headers.

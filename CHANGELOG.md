@@ -58,3 +58,17 @@
 - Knoppen "Verken Groen Leven"/"Verken Kunst" onder de intro-tekst
   verwijderd en in het hamburger-menu gezet, boven Over Ons en
   Contact (na de taal-switch). De categoriekaarten blijven staan.
+- Menu's (vlag-uitklap en hamburger, header én footer) klappen nu in
+  bij een klik elders op de pagina, op een link in het menu, of met
+  Escape (klein inline script; thema blijft puur CSS).
+- Over Ons/Contact in header en footer gecentreerd tussen vlag en
+  licht/donker-knop (grid: 1fr auto 1fr; op smaller scherm eigen rij).
+- Footer ziet er nu hetzelfde uit als de header (logo+vlag links,
+  Over Ons/Contact midden, licht/donker + hamburger rechts; panelen
+  openen omhoog). "Stuur een e-mail"/"Meer over Careel" staan in het
+  footer-menu.
+- GEO/SEO-bestanden toegevoegd en gelinkt onder de licht/donker-knop
+  in het footer-menu: llms.txt, llms-full.txt, robots.txt (AI-crawlers
+  welkom), sitemap.xml (met hreflang), agents.md en humans.txt.
+  Plus JSON-LD (Organization/WebSite/WebPage) in de head.
+  Preview blijft noindex via X-Robots-Tag; robots.txt is voor live.
