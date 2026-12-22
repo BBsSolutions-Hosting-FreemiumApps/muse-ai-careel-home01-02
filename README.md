@@ -9,7 +9,7 @@ Gebouwd als fixronde op de audit van
 - `index.html` — Nederlands
 - `en.html` — English
 - `ro.html` — Română
-- `style.css` — één stylesheet, geen frameworks, geen JavaScript
+- `style.css` — één stylesheet, geen frameworks; alleen een klein script in de HTML dat de menu's sluit bij een klik elders
 - `assets/` — logo, favicon en kaartillustraties (SVG, zelfstandig, geen externe bestanden nodig)
 - `llms.txt`, `llms-full.txt`, `robots.txt`, `sitemap.xml`, `agents.md`, `humans.txt` — GEO/SEO-bestanden voor AI en zoekmachines
 - `content/` — dezelfde inhoud als markdown per taal (`nl.md`, `en.md`, `ro.md`)
